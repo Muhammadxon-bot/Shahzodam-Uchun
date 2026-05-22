@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#eafff2" />
+    <title>Shahzodam Uchun</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+    <div class="floating-hearts" aria-hidden="true">
+      <span style="--x: 8%; --d: 17s; --s: 0.85; --delay: -3s">♡</span>
+      <span style="--x: 20%; --d: 22s; --s: 0.55; --delay: -12s">✦</span>
+      <span style="--x: 33%; --d: 19s; --s: 0.72; --delay: -7s">♡</span>
+      <span style="--x: 48%; --d: 24s; --s: 0.5; --delay: -15s">✧</span>
+      <span style="--x: 62%; --d: 18s; --s: 0.8; --delay: -5s">♡</span>
+      <span style="--x: 78%; --d: 26s; --s: 0.58; --delay: -16s">✦</span>
+      <span style="--x: 90%; --d: 21s; --s: 0.7; --delay: -10s">♡</span>
+      <span class="light-dot" style="--x: 13%; --d: 25s; --s: 0.9; --delay: -18s"></span>
+      <span class="light-dot" style="--x: 42%; --d: 28s; --s: 0.65; --delay: -6s"></span>
+      <span class="light-dot" style="--x: 57%; --d: 20s; --s: 0.72; --delay: -13s"></span>
+      <span class="light-dot" style="--x: 70%; --d: 29s; --s: 1; --delay: -22s"></span>
+      <span class="light-dot" style="--x: 86%; --d: 23s; --s: 0.58; --delay: -8s"></span>
+    </div>
+
+    <!-- OpeningScreen -->
+    <section class="opening-screen" aria-label="Shahzodam Uchun Ochilish Sahifasi">
+      <div class="opening-glow" aria-hidden="true"></div>
+      <div class="opening-content">
+        <p class="eyebrow">Muhammadqodirning Egasi</p>
+        <h1>Shahzodam Uchun...</h1>
+        <p>Bu Sahifa Faqat Sanga Atalgan.</p>
+        <button class="primary-button" id="startButton" type="button">
+          <span>Boshlash</span>
+        </button>
+      </div>
+    </section>
+
+    <main class="site-main" aria-hidden="true">
+      <!-- Hero -->
+      <section class="hero section-pad">
+        <div class="hero-copy reveal">
+          <p class="section-kicker">Shahzodamni Shahzodasi</p>
+          <h2>Qalbim Egasi Bo‘lgan Shahzodam...</h2>
+          <p class="hero-text">
+            Saning Borliging Qalbga Sokinlik Beradi.
+            Saning Mehring Oddiy Kunlarni Ham Chiroyli Qiladi.
+          </p>
+        </div>
+
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="heart-card">
+            <div class="soft-heart"></div>
+            <div class="ring ring-one"></div>
+            <div class="ring ring-two"></div>
+            <div class="spark spark-one"></div>
+            <div class="spark spark-two"></div>
+            <div class="spark spark-three"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PhotoSection -->
+      <section class="photo-section section-pad">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Xotira Uchun Joy</p>
+          <h2>Bizning Rasmimiz</h2>
+        </div>
+
+        <figure class="photo-card reveal">
+          <div class="photo-frame">
+            <img
+              id="couplePhoto"
+              src="public/images/us.jpg"
+              alt="Shahzodam Bilan Esdalik Rasmi"
+              loading="lazy"
+            />
+            <div class="photo-placeholder">
+              <span>Bizning Rasmimiz Shu Yerda Bo‘ladi</span>
+            </div>
+          </div>
+          <figcaption>
+            Ba’zi Insonlar Hayotga Shunchaki Kirmaydi.
+            Ular Qalbda Joy Oladi.
+          </figcaption>
+        </figure>
+      </section>
+
+      <!-- MemoriesGallery -->
+      <section class="memories-gallery section-pad" aria-label="Bizning Rasmlarimiz Galereyasi">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Bizdan Qolgan Lahzalar</p>
+          <h2>Barcha Rasmlarimiz</h2>
+          <p class="section-note">
+            Har Bir Rasmda Sanga Bo‘lgan Mehrimdan Bir Parcha Bor.
+          </p>
+        </div>
+
+        <div class="memories-rail" id="memoriesGrid"></div>
+      </section>
+
+      <!-- QualitiesSection -->
+      <section class="qualities-section section-pad">
+        <div class="section-heading reveal">
+          <p class="section-kicker">Sanda Menga Yoqadigan Narsalar</p>
+          <h2>Saning Go‘zal Taraflaring</h2>
+        </div>
+
+        <div class="qualities-grid">
+          <article class="quality-card reveal" style="--delay: 0ms">
+            <span class="quality-mark">01</span>
+            <h3>Qalbing</h3>
+            <p>Saning Borliging Qalbing Qanday Go‘zal Ekanini Ko‘rsatadi.</p>
+          </article>
+          <article class="quality-card reveal" style="--delay: 90ms">
+            <span class="quality-mark">02</span>
+            <h3>Mehring</h3>
+            <p>Saning Mehring Gaplardan Ko‘ra Kuchliroq Seziladi.</p>
+          </article>
+          <article class="quality-card reveal" style="--delay: 180ms">
+            <span class="quality-mark">03</span>
+            <h3>Sokinliging</h3>
+            <p>Saning Borliging Odamga Tinchlik Beradi.</p>
+          </article>
+          <article class="quality-card reveal" style="--delay: 270ms">
+            <span class="quality-mark">04</span>
+            <h3>Qadrlashing</h3>
+            <p>Sanda Insonni Qadrlash Bor. Bu Juda Qimmat Narsa.</p>
+          </article>
+          <article class="quality-card reveal" style="--delay: 360ms">
+            <span class="quality-mark">05</span>
+            <h3>Samimiyliging</h3>
+            <p>Saning Samimiyliging Qalbga Yaqin.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- LoveLetter -->
+      <section class="letter-section section-pad">
+        <div class="letter-card reveal">
+          <p class="section-kicker">Qalbimdagi Maktub</p>
+          <h2>Sanga Aytmoqchi Bo‘lgan Gaplarim...</h2>
+          <div class="letter-text">
+            <p>
+              Shahzodam, Sani Oddiy So‘zlar Bilan Ta’riflash Qiyin.
+              Chunki San Faqat Chiroyli Inson Emassan.
+              Sanda Qalbni Tortadigan Mehring Va O'jarliging Bor.
+            </p>
+            <p>
+              Saning Sokinliging, Mehring Va Samimiyliging Menga Juda Qadrli.
+              Ba’zan Inson Kimnidir Ko‘rib, Qalbi Tinchiydi.
+              San Men Uchun Shunaqa Insonsan.
+            </p>
+            <p>
+              Men Sani Faqat Yoqtirganim Uchun Emas,
+              Sani Qadrlaganim Uchun Ham Bu Sahifani Yaratdim.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- MusicButton -->
+      <section class="music-section section-pad">
+        <div class="music-card reveal">
+          <div>
+            <p class="section-kicker">Yumshoq Ohang</p>
+            <h2>Bu Sahifaga Sokin Musiqa Hamrohlik Qilsin</h2>
+          </div>
+          <button class="music-button" id="musicToggle" type="button" aria-pressed="false">
+            <span class="music-icon" aria-hidden="true">
+              <span class="music-note"></span>
+              <span class="pause-bars"></span>
+            </span>
+            <span class="music-label">Musiqani Yoqish</span>
+          </button>
+          <audio id="romanticAudio" src="public/music/music.mp3" preload="none" loop></audio>
+        </div>
+      </section>
+
+      <!-- FeelingSection -->
+      <section class="feeling-section section-pad">
+        <div class="feeling-glow" aria-hidden="true"></div>
+        <div class="feeling-card reveal">
+          <p class="section-kicker">So‘zsiz Anglanadigan Hislar</p>
+          <h2>Ba’zi Hislar So‘zsiz Ham Tushuniladi...</h2>
+          <p>
+            Men Bu Sahifani Shunchaki Chiroyli Ko‘rinishi Uchun Yaratmadim.
+            Bu Yerda Mening Sanga Bo‘lgan Hurmatim, Mehrim Va Qalbimdagi Gaplar Bor.
+          </p>
+        </div>
+      </section>
+
+      <!-- FinalSection -->
+      <section class="final-section section-pad">
+        <div class="final-card reveal">
+          <div class="final-heart" aria-hidden="true"></div>
+          <h2>
+            <span>Shahzodam, San Mening Hayotimdagi Eng Chiroyli Tasodif Emassan.</span>
+            <strong>San Men Duo Qilib Kutgan Insonimsan.</strong>
+          </h2>
+          <p>Bu Sahifa Faqat Sanga Atalgan.</p>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
